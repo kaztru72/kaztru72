@@ -13,8 +13,6 @@
 - **[影片合併](https://github.com/kaztru72/moheng-showcase/tree/main/video-merger)**——拖拉合併影片的桌面工具（Python＋ffmpeg，寬字元拖放修復）
 - **[墨衡對位標註器](https://github.com/kaztru72/moheng-showcase/tree/main/art-annotator)**——遊戲／美術協作用的座標語言儀器（主體單一 HTML，零安裝）
 
-台股觀測平台、投資帳本、小孩遊戲等自用成品，整理好就會陸續上架。
-
 ## 給訪客
 
 歡迎在公開倉的 Issues 留言——好用、難用、哪裡看不懂都算評論，鼓勵加油也收。
