@@ -8,8 +8,9 @@
 
 這個帳號的每個作品都是這套流程的實例：從一句需求出發，經過藍圖、施工、三級品管、實機冒煙，到可日常使用的成品。
 
-## 公開作品（moheng-showcase）
+## 公開作品
 
+- **[速食店（線上試玩）](https://kaztru72.itch.io/speed-diner)**——兩分鐘的廚房生存戰，1280×720 網頁小遊戲，瀏覽器直開免安裝（源碼在 [moheng-showcase/speed-diner](https://github.com/kaztru72/moheng-showcase/tree/main/speed-diner)）
 - **[影片合併](https://github.com/kaztru72/moheng-showcase/tree/main/video-merger)**——拖拉合併影片的桌面工具（Python＋ffmpeg，寬字元拖放修復）
 - **[墨衡對位標註器](https://github.com/kaztru72/moheng-showcase/tree/main/art-annotator)**——遊戲／美術協作用的座標語言儀器（主體單一 HTML，零安裝）
 
